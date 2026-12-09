@@ -44,7 +44,8 @@ Run `:Copilot auth` once if you use Copilot.
 
 ## Keys
 
-The leader key is `Space`.
+The leader key is `Space`. These are the bindings this config adds; the full cheatsheet, plugin
+defaults included, is in [CHEATSHEET.md](CHEATSHEET.md).
 
 | Keys                                      | Action                                                                        |
 | ----------------------------------------- | ----------------------------------------------------------------------------- |
